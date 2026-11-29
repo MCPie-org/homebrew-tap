@@ -1,18 +1,18 @@
 class Mcpie < Formula
   desc "Contributor CLI for the MCPie public records network"
   homepage "https://mcpie.xyz/contribute"
-  version "0.4.14"
+  version "0.4.15"
   license "Apache-2.0"
   depends_on :macos
 
   on_arm do
-    url "https://downloads.mcpie.xyz/v0.4.14/mcpie-v0.4.14-macos-arm64.tar.gz"
-    sha256 "d64f18b36fb91a988248de4366e3609e9ed4677b6f4e0b97653515c25da78152"
+    url "https://downloads.mcpie.xyz/v0.4.15/mcpie-v0.4.15-macos-arm64.tar.gz"
+    sha256 "0d5a8cf01e452da48ad7c241ef990634291acdf935ee8fd5d7b4b3aca60560e4"
   end
 
   on_intel do
-    url "https://downloads.mcpie.xyz/v0.4.14/mcpie-v0.4.14-macos-x64.tar.gz"
-    sha256 "efa800eb956d56c1038a5a3f05b08cdae95b177817ad1a99b71cbd052fa35748"
+    url "https://downloads.mcpie.xyz/v0.4.15/mcpie-v0.4.15-macos-x64.tar.gz"
+    sha256 "692a42f33f525b8e39a615f542402bab8055c60b0aa9b1c4b54777342b42cd90"
   end
 
   def install
